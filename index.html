@@ -1,0 +1,522 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 Things I Love About My Jaanu Hana ❤️</title><style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f1115,#1a1f18);
+min-height:100vh;
+overflow-x:hidden;
+color:white;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%, rgba(255,105,180,.15), transparent 25%),
+radial-gradient(circle at 80% 80%, rgba(107,142,35,.18), transparent 25%);
+pointer-events:none;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 12s linear infinite;
+opacity:.4;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+10%{
+opacity:.5;
+}
+100%{
+transform:translateY(-120px);
+opacity:0;
+}
+}
+
+.screen{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.card{
+width:100%;
+max-width:700px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+border-radius:30px;
+padding:40px;
+text-align:center;
+box-shadow:0 0 30px rgba(255,105,180,.15);
+}
+
+h1{
+font-size:2.5rem;
+margin-bottom:20px;
+color:#ffb6d9;
+}
+
+.subtitle{
+color:#d8d8d8;
+margin-bottom:30px;
+}
+
+.options{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:20px;
+}
+
+.option{
+padding:18px;
+border:none;
+border-radius:18px;
+font-size:1rem;
+cursor:pointer;
+background:rgba(255,255,255,.08);
+color:white;
+transition:.3s;
+}
+
+.option:hover{
+transform:scale(1.05);
+background:rgba(255,105,180,.2);
+}
+
+.message{
+margin-top:25px;
+color:#ffd7e8;
+min-height:30px;
+}
+
+.secret{
+display:none;
+margin-top:25px;
+padding:18px;
+border:none;
+border-radius:18px;
+font-size:1.1rem;
+cursor:pointer;
+background:linear-gradient(45deg,#ff7eb6,#ffb6d9);
+color:black;
+font-weight:bold;
+animation:pulse 2s infinite;
+}@keyframes pulse{
+0%,100%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.05);
+}
+}
+
+.popup{
+position:fixed;
+inset:0;
+background:#0c0d10;
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:999;
+}
+
+.popup-card{
+max-width:850px;
+background:rgba(255,255,255,.08);
+padding:50px;
+border-radius:30px;
+text-align:center;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.popup h2{
+font-size:3rem;
+color:#ffb6d9;
+margin-bottom:20px;
+}
+
+.popup p{
+line-height:1.8;
+font-size:1.1rem;
+}
+
+.open-btn{
+margin-top:30px;
+padding:18px 30px;
+border:none;
+border-radius:20px;
+font-size:1.1rem;
+cursor:pointer;
+background:linear-gradient(45deg,#ff7eb6,#6b8e23);
+color:white;
+font-weight:bold;
+}
+
+#reasonsPage{
+display:none;
+padding:40px 20px;
+}
+
+.title{
+text-align:center;
+font-size:3rem;
+margin-bottom:15px;
+color:#ffb6d9;
+}
+
+.subtitle2{
+text-align:center;
+margin-bottom:40px;
+color:#ddd;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1400px;
+margin:auto;
+}
+
+.reason-card{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.1);
+border-radius:25px;
+padding:25px;
+cursor:pointer;
+transition:.3s;
+min-height:150px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.reason-card:hover{
+transform:translateY(-5px);
+}
+
+.reason-card.special{
+background:linear-gradient(
+135deg,
+rgba(255,215,0,.18),
+rgba(255,183,0,.08)
+);
+border:1px solid rgba(255,215,0,.45);
+box-shadow:0 0 20px rgba(255,215,0,.25);
+}
+
+.reason-card.special:hover{
+box-shadow:0 0 35px rgba(255,215,0,.45);
+transform:translateY(-8px);
+}
+
+.hidden-text{
+display:none;
+line-height:1.6;
+}
+
+.opened .hidden-text{
+display:block;
+}
+
+.opened .cover{
+display:none;
+}
+
+.reason-card.special:last-child{
+animation:goldPulse 3s infinite;
+}
+
+@keyframes goldPulse{
+0%,100%{
+box-shadow:0 0 20px rgba(255,215,0,.3);
+}
+50%{
+box-shadow:
+0 0 50px rgba(255,215,0,.8),
+0 0 80px rgba(255,182,193,.4);
+}
+}
+
+</style></head><body><div class="heart" style="left:10%">💖</div>
+<div class="heart" style="left:25%;animation-delay:2s">❤️</div>
+<div class="heart" style="left:45%;animation-delay:5s">💖</div>
+<div class="heart" style="left:65%;animation-delay:1s">❤️</div>
+<div class="heart" style="left:85%;animation-delay:3s">💖</div><section class="screen"><div class="card"><h1>💖 For Hana's Eyes Only 💖</h1><p class="subtitle">
+Before entering, answer one important question...
+</p><h2 style="margin-bottom:20px;">
+What is Ayan's favorite thing in the world?
+</h2><div class="options"><button class="option" onclick="wrong(1)">
+🏆 Sports
+</button><button class="option" onclick="wrong(2)">
+😴 Sleep
+</button><button class="option" onclick="wrong(3)">
+🍕 Food
+</button><button class="option" onclick="wrong(4)">
+💪 Gym
+</button></div><div class="message" id="msg"></div><button class="secret" id="secretBtn" onclick="openPopup()">
+💖 Obviously it's you, pagal. 💖
+</button></div></section><div class="popup" id="popup"><div class="popup-card"><h2>I LOVEEE YOU JAANU ❤️</h2><p>Four years couldn't separate what Allah had written.
+<br><br>
+
+Thank you for staying loyal.
+<br>
+
+Thank you for coming back.
+<br>
+
+Thank you for being beautiful, caring, hardworking and devoted to your deen.
+<br><br>
+
+Your art is beautiful because of the meaning behind it.
+<br>
+
+Your writing is beautiful because of the effort and heart you put into it.
+<br><br>
+
+You are my sweetheart.
+<br>
+
+You are my darling.
+<br>
+
+You are my beautiful Hana.
+<br><br>
+
+— Ayan ❤️
+
+</p><button class="open-btn" onclick="openReasons()">
+✨ Open My Heart ✨
+</button></div></div><section id="reasonsPage"><h1 class="title">
+💌 100 Things I Love About My Jaanu Hana
+</h1><p class="subtitle2">
+Open each envelope to discover a piece of my heart ❤️
+</p><div class="grid" id="reasonsGrid"><!-- PASTE PART 2 AND PART 3 HERE --></div></section><script>
+
+let clicked=[];
+
+function wrong(id){
+
+if(!clicked.includes(id)){
+clicked.push(id);
+}
+
+const messages={
+1:"You know I love sports... but not THAT much 😭",
+2:"Tempting, but nope sweetheart ❤️",
+3:"I do love food, but try again 😙",
+4:"Gym is important... but there's something I love more 👀"
+};
+
+document.getElementById("msg").innerText=messages[id];
+
+if(clicked.length===4){
+document.getElementById("secretBtn").style.display="inline-block";
+document.getElementById("msg").innerText=
+"🤔 Hmmm... none of those seem right...";
+}
+
+}
+
+function openPopup(){
+document.getElementById("popup").style.display="flex";
+}
+
+document.getElementById("popup").addEventListener("click",function(){
+
+document.getElementById("popup").style.display="none";
+
+document.querySelector(".screen").style.display="none";
+
+document.getElementById("reasonsPage").style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+});
+
+function openReasons(){
+document.getElementById("popup").style.display="none";
+document.querySelector(".screen").style.display="none";
+document.getElementById("reasonsPage").style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+}
+
+function reveal(card){
+card.classList.toggle("opened");
+}
+
+/* Extra floating hearts */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.innerHTML=Math.random()>0.5?"💖":"❤️";
+
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"vw";
+heart.style.bottom="-50px";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.opacity="0.4";
+heart.style.pointerEvents="none";
+heart.style.zIndex="1";
+
+document.body.appendChild(heart);
+
+let pos=0;
+
+const interval=setInterval(()=>{
+
+pos+=2;
+
+heart.style.transform=
+`translateY(-${pos}px)`;
+
+if(pos>window.innerHeight+200){
+
+clearInterval(interval);
+heart.remove();
+
+}
+
+},30);
+
+}
+
+setInterval(createHeart,1800);
+
+</script></body>
+</html><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #1</div><div class="hidden-text">Because you came back to me after four years.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #2</div><div class="hidden-text">Because your loyalty never faded.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #3</div><div class="hidden-text">Because you are beautiful inside and out.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #4</div><div class="hidden-text">Because your caring heart makes everyone around you feel loved.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #5</div><div class="hidden-text">Because you always try your best.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #6</div><div class="hidden-text">Because your smile can instantly improve my day.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #7</div><div class="hidden-text">Because your deen is beautiful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #8</div><div class="hidden-text">Because your kindness is genuine.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #9</div><div class="hidden-text">Because you always care about the people you love.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #10 💛</div><div class="hidden-text">Memory Card: Four years passed, yet somehow my heart still found its way back to you.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #11</div><div class="hidden-text">Because your art has meaning behind it.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #12</div><div class="hidden-text">Because your writing always has effort and heart in it.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #13</div><div class="hidden-text">Because you're hardworking.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #14</div><div class="hidden-text">Because you're stronger than you realize.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #15</div><div class="hidden-text">Because talking to you never gets boring.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #16</div><div class="hidden-text">Because you understand me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #17</div><div class="hidden-text">Because you make me feel lucky.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #18</div><div class="hidden-text">Because you're thoughtful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #19</div><div class="hidden-text">Because your happiness matters to me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #20 💛</div><div class="hidden-text">Memory Card: The day you came back felt like getting a missing piece of my heart returned.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #21</div><div class="hidden-text">Because you're my sweetheart.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #22</div><div class="hidden-text">Because you're my darling.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #23</div><div class="hidden-text">Because you'll always be my jaanu.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #24</div><div class="hidden-text">Because you make ordinary days special.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #25</div><div class="hidden-text">Because you somehow manage to make me smile.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #26</div><div class="hidden-text">Because you're adorable when you're stubborn.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #27</div><div class="hidden-text">Because even when you ragebait me, I still adore you 😭❤️</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #28</div><div class="hidden-text">Because your voice comforts me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #29</div><div class="hidden-text">Because you make me want to become better.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #30 💛</div><div class="hidden-text">Memory Card: Distance tested us, but it never erased what I felt for you.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #31</div><div class="hidden-text">Because your heart is beautiful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #32</div><div class="hidden-text">Because you're genuine.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #33</div><div class="hidden-text">Because you're patient.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #34</div><div class="hidden-text">Because you care deeply.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #35</div><div class="hidden-text">Because your presence makes life brighter.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #36</div><div class="hidden-text">Because you're one of the strongest people I know.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #37</div><div class="hidden-text">Because you're intelligent.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #38</div><div class="hidden-text">Because you never stop growing.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #39</div><div class="hidden-text">Because you inspire me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #40 💛</div><div class="hidden-text">Memory Card: I never stopped believing there was something special about us.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #41</div><div class="hidden-text">Because your laugh is precious.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #42</div><div class="hidden-text">Because you're worth waiting for.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #43</div><div class="hidden-text">Because you're worth fighting for.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #44</div><div class="hidden-text">Because you make me proud.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #45</div><div class="hidden-text">Because you're unique.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #46</div><div class="hidden-text">Because your effort never goes unnoticed.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #47</div><div class="hidden-text">Because your soul shines through everything you create.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #48</div><div class="hidden-text">Because you make me feel understood.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #49</div><div class="hidden-text">Because life is better with you in it.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #50 💛</div><div class="hidden-text">Memory Card: If I had to choose again, I'd still choose you every single time.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #51</div><div class="hidden-text">Because you're my favorite notification.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #52</div><div class="hidden-text">Because your caring nature never fails to amaze me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #53</div><div class="hidden-text">Because you always try to do what's right.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #54</div><div class="hidden-text">Because you have a beautiful heart.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #55</div><div class="hidden-text">Because your smile deserves to be protected.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #56</div><div class="hidden-text">Because you make me laugh.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #57</div><div class="hidden-text">Because you somehow make every conversation interesting.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #58</div><div class="hidden-text">Because your kindness isn't fake.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #59</div><div class="hidden-text">Because you're adorable without even trying.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #60 💛</div><div class="hidden-text">Memory Card: Some people wait a lifetime for a second chance. I got mine when you came back.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #61</div><div class="hidden-text">Because you're thoughtful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #62</div><div class="hidden-text">Because you're gentle even when life is hard.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #63</div><div class="hidden-text">Because your effort makes everything you do more beautiful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #64</div><div class="hidden-text">Because you inspire me to work harder.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #65</div><div class="hidden-text">Because you're one of a kind.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #66</div><div class="hidden-text">Because you're cute when you pretend not to be.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #67</div><div class="hidden-text">Because you make me feel lucky.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #68</div><div class="hidden-text">Because you're stronger than you think.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #69</div><div class="hidden-text">Because your presence feels like home.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #70 💛</div><div class="hidden-text">Memory Card: Every year apart only proved how special you truly are.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #71</div><div class="hidden-text">Because your happiness matters to me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #72</div><div class="hidden-text">Because your dreams matter to me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #73</div><div class="hidden-text">Because you're genuinely beautiful.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #74</div><div class="hidden-text">Because your deen inspires me.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #75</div><div class="hidden-text">Because you care deeply about others.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #76</div><div class="hidden-text">Because you make life brighter.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #77</div><div class="hidden-text">Because I love hearing about your day.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #78</div><div class="hidden-text">Because you're worth every bit of effort.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #79</div><div class="hidden-text">Because your heart is pure.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #80 💛</div><div class="hidden-text">Memory Card: Thank you for staying loyal when life could have taken us in different directions.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #81</div><div class="hidden-text">Because you believe in growth.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #82</div><div class="hidden-text">Because you're hardworking.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #83</div><div class="hidden-text">Because you make me proud.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #84</div><div class="hidden-text">Because you're my favorite person.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #85</div><div class="hidden-text">Because you never stop trying.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #86</div><div class="hidden-text">Because your heart shows in everything you do.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #87</div><div class="hidden-text">Because you're beautiful when you're happy.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #88</div><div class="hidden-text">Because you're beautiful when you're serious.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #89</div><div class="hidden-text">Because you're beautiful when you're being yourself.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #90 💛</div><div class="hidden-text">Memory Card: Somehow Allah wrote our story twice, and I'll always be grateful for that.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #91</div><div class="hidden-text">Because you make my world better.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #92</div><div class="hidden-text">Because I trust you.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #93</div><div class="hidden-text">Because I admire you.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #94</div><div class="hidden-text">Because I respect you.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #95</div><div class="hidden-text">Because I love who you are.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #96</div><div class="hidden-text">Because I love who you're becoming.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #97</div><div class="hidden-text">Because you're my sweetheart.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #98</div><div class="hidden-text">Because you're my darling.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #99</div><div class="hidden-text">Because you're my beautiful Jaanu Hana.</div></div><div class="reason-card" onclick="reveal(this)"><div class="cover">💌 Reason #100 ❤️</div><div class="hidden-text"><strong>My Dearest Hana,</strong><br><br>Four years passed. Life changed. People changed. Yet somehow Allah brought us back together.<br><br>Thank you for staying loyal. Thank you for caring. Thank you for being the beautiful soul you are.<br><br>Your art is beautiful because of the meaning behind it. Your writing is beautiful because of the effort you pour into it. And you are beautiful because of your heart.<br><br>You ragebait me sometimes 😙, but you'll always be my sweetheart, my darling, my jaanu.<br><br>No matter how many reasons I write, I'll always find another reason to love you.<br><br>Forever yours,<br><strong>Ayan ❤️</strong></div></div><script>
+
+let clicked=[];
+
+function wrong(id){
+
+if(!clicked.includes(id)){
+clicked.push(id);
+}
+
+const messages={
+1:"You know I love sports... but not THAT much 😭",
+2:"Tempting, but nope sweetheart ❤️",
+3:"I do love food, but try again 😙",
+4:"Gym is important... but there's something I love more 👀"
+};
+
+document.getElementById("msg").innerText=messages[id];
+
+if(clicked.length===4){
+document.getElementById("secretBtn").style.display="inline-block";
+document.getElementById("msg").innerText=
+"🤔 Hmmm... none of those seem right...";
+}
+
+}
+
+function openPopup(){
+document.getElementById("popup").style.display="flex";
+}
+
+document.getElementById("popup").addEventListener("click",function(){
+
+document.getElementById("popup").style.display="none";
+
+document.querySelector(".screen").style.display="none";
+
+document.getElementById("reasonsPage").style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+});
+
+function openReasons(){
+document.getElementById("popup").style.display="none";
+document.querySelector(".screen").style.display="none";
+document.getElementById("reasonsPage").style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+}
+
+function reveal(card){
+card.classList.toggle("opened");
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.innerHTML=Math.random()>0.5?"💖":"❤️";
+
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"vw";
+heart.style.bottom="-50px";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.opacity="0.4";
+heart.style.pointerEvents="none";
+heart.style.zIndex="1";
+
+document.body.appendChild(heart);
+
+let pos=0;
+
+const interval=setInterval(()=>{
+
+pos+=2;
+
+heart.style.transform=
+`translateY(-${pos}px)`; 
+
+if(pos>window.innerHeight+200){
+
+clearInterval(interval);
+heart.remove();
+
+}
+
+},30);
+
+}
+
+setInterval(createHeart,1800);
+
+</script>
+
+</body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </html>
